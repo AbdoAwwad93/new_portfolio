@@ -1,6 +1,52 @@
 "use client";
 
+import Image from "next/image";
 import { useLanguage } from "../i18n/LanguageContext";
+
+const certificates = [
+  {
+    title: "Fundamentals of Network Engineering",
+    issuer: "Udemy",
+    href: "https://drive.google.com/file/d/1GxZFw5JtjMAvkIt3duTsujwuD9XROp1U/view?usp=sharing",
+    image: "/certificates/fundamentals-of-network-engineering.png",
+    imageAlt: "Fundamentals of Network Engineering certificate from Udemy",
+  },
+  {
+    title: "Linux Red Hat System Administration I",
+    issuer: "Mahara Tech",
+    href: "https://drive.google.com/file/d/12S64d4RWwQtESOru8c9Z9TBZNsjQ3FAl/view?usp=drive_link",
+    image: "/certificates/linux-red-hat-system-administration.png",
+    imageAlt: "Linux Red Hat System Administration I certificate from Mahara Tech",
+  },
+  {
+    title: "Foundational C#",
+    issuer: "freeCodeCamp & Microsoft",
+    href: "https://freecodecamp.org/certification/abdulrahman_awwad/foundational-c-sharp-with-microsoft",
+    image: "/certificates/foundational-c-sharp.png",
+    imageAlt: "Foundational C# certificate from freeCodeCamp and Microsoft",
+  },
+  {
+    title: "Database Fundamentals",
+    issuer: "Mahara Tech",
+    href: "https://drive.google.com/file/d/1Bp8yspG-WFlb2NArWshJxX21SKEME61A/view?usp=sharing",
+    image: "/certificates/database-fundamentals.png",
+    imageAlt: "Database Fundamentals certificate from Mahara Tech",
+  },
+  {
+    title: "Cloud and Virtualization Concepts",
+    issuer: "Mahara Tech",
+    href: "https://drive.google.com/file/d/1u7DXZADnrxqy2uqeRpjbGN6Lut6aT_wf/view?usp=drive_link",
+    image: "/certificates/cloud-and-virtualization.png",
+    imageAlt: "Cloud and Virtualization Concepts certificate from Mahara Tech",
+  },
+  {
+    title: "Introduction to Cloud Computing",
+    issuer: "Simplilearn SkillUp",
+    href: "https://drive.google.com/file/d/1tlqI4MMRT4mdCfTZEYjDFl-BudXyQrPX/view?usp=drive_link",
+    image: "/certificates/introduction-to-cloud-computing-simplilearn.png",
+    imageAlt: "Introduction to Cloud Computing certificate from Simplilearn SkillUp",
+  },
+];
 
 export default function EducationSection() {
   const { t } = useLanguage();
@@ -27,127 +73,56 @@ export default function EducationSection() {
           </div>
           
           <h3 className="mb-6 text-center text-lg font-semibold">{t("edu.certs")}</h3>
-          <div className="mx-auto mb-16 grid max-w-3xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            
-            <a 
-              href="https://www.freecodecamp.org/certification/Abdulrahman_Awwad/foundational-c-sharp-with-microsoft" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="relative transition-all duration-500 ease-out motion-reduce:duration-300 opacity-100 translate-y-0 motion-reduce:translate-y-0 flex flex-col items-center gap-3 rounded-2xl border border-border bg-card p-6 text-center hover:border-foreground/30 hover:shadow-md cursor-pointer group"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="absolute top-3.5 end-3.5 size-4 text-muted-foreground opacity-60 transition-all group-hover:opacity-100 group-hover:text-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                <path d="M12 6h6v6"></path>
-                <path d="M11 13l7 -7"></path>
-                <path d="M18 13v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6"></path>
-              </svg>
-              <span className="flex size-11 items-center justify-center rounded-full border border-border bg-background group-hover:border-foreground/30 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="tabler-icon tabler-icon-certificate size-5">
-                  <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
-                  <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"></path>
-                  <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"></path>
-                  <path d="M6 9l12 0"></path>
-                  <path d="M6 12l3 0"></path>
-                  <path d="M6 15l2 0"></path>
-                </svg>
-              </span>
-              <div>
-                <p className="text-sm font-semibold group-hover:text-primary transition-colors" dir="ltr">
-                  Foundational C#
-                </p>
-                <p className="mt-1 text-xs text-muted-foreground">Microsoft</p>
-              </div>
-            </a>
-            
-            <a 
-              href="https://drive.google.com/file/d/1Bp8yspG-WFlb2NArWshJxX21SKEME61A/view?usp=sharing" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="relative transition-all duration-500 ease-out motion-reduce:duration-300 opacity-100 translate-y-0 motion-reduce:translate-y-0 flex flex-col items-center gap-3 rounded-2xl border border-border bg-card p-6 text-center hover:border-foreground/30 hover:shadow-md cursor-pointer group" 
-              style={{"transitionDelay":"50ms"}}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="absolute top-3.5 end-3.5 size-4 text-muted-foreground opacity-60 transition-all group-hover:opacity-100 group-hover:text-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                <path d="M12 6h6v6"></path>
-                <path d="M11 13l7 -7"></path>
-                <path d="M18 13v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6"></path>
-              </svg>
-              <span className="flex size-11 items-center justify-center rounded-full border border-border bg-background group-hover:border-foreground/30 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="tabler-icon tabler-icon-certificate size-5">
-                  <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
-                  <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"></path>
-                  <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"></path>
-                  <path d="M6 9l12 0"></path>
-                  <path d="M6 12l3 0"></path>
-                  <path d="M6 15l2 0"></path>
-                </svg>
-              </span>
-              <div>
-                <p className="text-sm font-semibold group-hover:text-primary transition-colors" dir="ltr">
-                  Database Fundamentals
-                </p>
-                <p className="mt-1 text-xs text-muted-foreground">Mahara Tech</p>
-              </div>
-            </a>
-            
-            <a 
-              href="https://drive.google.com/file/d/1u7DXZADnrxqy2uqeRpjbGN6Lut6aT_wf/view?usp=drive_link" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="relative transition-all duration-500 ease-out motion-reduce:duration-300 opacity-100 translate-y-0 motion-reduce:translate-y-0 flex flex-col items-center gap-3 rounded-2xl border border-border bg-card p-6 text-center hover:border-foreground/30 hover:shadow-md cursor-pointer group" 
-              style={{"transitionDelay":"100ms"}}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="absolute top-3.5 end-3.5 size-4 text-muted-foreground opacity-60 transition-all group-hover:opacity-100 group-hover:text-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                <path d="M12 6h6v6"></path>
-                <path d="M11 13l7 -7"></path>
-                <path d="M18 13v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6"></path>
-              </svg>
-              <span className="flex size-11 items-center justify-center rounded-full border border-border bg-background group-hover:border-foreground/30 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="tabler-icon tabler-icon-certificate size-5">
-                  <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
-                  <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"></path>
-                  <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"></path>
-                  <path d="M6 9l12 0"></path>
-                  <path d="M6 12l3 0"></path>
-                  <path d="M6 15l2 0"></path>
-                </svg>
-              </span>
-              <div>
-                <p className="text-sm font-semibold group-hover:text-primary transition-colors" dir="ltr">
-                  Cloud and Virtualization Concepts
-                </p>
-                <p className="mt-1 text-xs text-muted-foreground">Mahara Tech</p>
-              </div>
-            </a>
-            
-            <a 
-              href="https://drive.google.com/file/d/12S64d4RWwQtESOru8c9Z9TBZNsjQ3FAl/view?usp=drive_link" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="relative transition-all duration-500 ease-out motion-reduce:duration-300 opacity-100 translate-y-0 motion-reduce:translate-y-0 flex flex-col items-center gap-3 rounded-2xl border border-border bg-card p-6 text-center hover:border-foreground/30 hover:shadow-md cursor-pointer group" 
-              style={{"transitionDelay":"150ms"}}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="absolute top-3.5 end-3.5 size-4 text-muted-foreground opacity-60 transition-all group-hover:opacity-100 group-hover:text-foreground group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                <path d="M12 6h6v6"></path>
-                <path d="M11 13l7 -7"></path>
-                <path d="M18 13v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6"></path>
-              </svg>
-              <span className="flex size-11 items-center justify-center rounded-full border border-border bg-background group-hover:border-foreground/30 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="tabler-icon tabler-icon-certificate size-5">
-                  <path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
-                  <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"></path>
-                  <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"></path>
-                  <path d="M6 9l12 0"></path>
-                  <path d="M6 12l3 0"></path>
-                  <path d="M6 15l2 0"></path>
-                </svg>
-              </span>
-              <div>
-                <p className="text-sm font-semibold group-hover:text-primary transition-colors" dir="ltr">
-                  Linux Red Hat System Administration I
-                </p>
-                <p className="mt-1 text-xs text-muted-foreground">Red Hat</p>
-              </div>
-            </a>
-            
+          <div className="mx-auto mb-16 grid max-w-4xl gap-5 sm:grid-cols-2">
+            {certificates.map((certificate, index) => (
+              <a
+                key={certificate.title}
+                href={certificate.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-2xl border border-border bg-card transition-all hover:-translate-y-1 hover:border-foreground/30 hover:shadow-lg"
+                style={{ transitionDelay: `${index * 50}ms` }}
+              >
+                <div className="relative aspect-[1.42] overflow-hidden border-b border-border bg-muted/40">
+                  <Image
+                    src={certificate.image}
+                    alt={certificate.imageAlt}
+                    fill
+                    unoptimized
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-contain p-2 transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute end-3 top-3 rounded-full border border-border/70 bg-background/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground backdrop-blur">
+                    {certificate.issuer}
+                  </span>
+                </div>
+                <div className="flex min-h-24 items-center justify-between gap-4 p-5">
+                  <div>
+                    <p className="text-sm font-semibold leading-snug transition-colors group-hover:text-primary" dir="ltr">
+                      {certificate.title}
+                    </p>
+                    <p className="mt-1.5 text-xs text-muted-foreground">{certificate.issuer}</p>
+                  </div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    className="size-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-foreground"
+                  >
+                    <path d="M12 6h6v6" />
+                    <path d="m11 13 7-7" />
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  </svg>
+                </div>
+              </a>
+            ))}
           </div>
           
           <h3 className="mb-6 text-center text-lg font-semibold">{t("edu.volunteer.heading")}</h3>
