@@ -109,6 +109,11 @@ export const translations: Record<string, { ar: string; en: string }> = {
   // Projects
   "projects.heading": { ar: "أبرز المشاريع", en: "Featured Projects" },
   "projects.subtitle": { ar: "مجموعة من التطبيقات والأنظمة التي قمت بتطويرها.", en: "A collection of applications and systems I have developed." },
+  "projects.myredis.name": { ar: "My-Redis – خادم متوافق مع Redis من الصفر", en: "My-Redis – Redis-Compatible Server from Scratch" },
+  "projects.myredis.desc": {
+    ar: "خادم متوافق مع Redis مبني من الصفر بـ C# و .NET 10: بروتوكول RESP عبر TCP مع عملاء متزامنين، نسخ متماثل (Replication)، حفظ RDB و AOF، Streams ومجموعات مرتبة (Sorted Sets) و Geo و Pub/Sub ومعاملات (Transactions) و ACL/AUTH بكلمات مرور لكل مستخدم.",
+    en: "A Redis-compatible server built from scratch in C#/.NET 10: RESP protocol over TCP with concurrent clients, replication, RDB and AOF persistence, streams, sorted sets, geo, pub/sub, transactions, and ACL/AUTH with per-user passwords."
+  },
   "projects.parkly.name": { ar: "Parkly – منصة إدارة مواقف السيارات والحجوزات", en: "Parkly – Parking Management & Reservation Platform" },
   "projects.parkly.desc": {
     ar: "تطوير واجهات RESTful API لاستكشاف مواقف السيارات والبحث عنها، وتقديم التوصيات، وإدارة الحجوزات، ولوحات تحكم المسؤولين والمالكين. تنفيذ التحقق من الدخول باستخدام رموز QR، ونتائج بحث مقسمة إلى صفحات، وإشعارات عبر Firebase Cloud Messaging (FCM). تحسين قابلية صيانة النظام عبر معالجة مركزية للاستثناءات، وتسجيل منظم للأحداث، ومعمارية خدمات معيارية.",
